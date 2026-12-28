@@ -1,0 +1,70 @@
+{
+  "version": "2026.12.28.1",
+  "updatedAt": "2026-12-28T09:00:00Z",
+  "drinks": [
+    {
+      "id": "luckin-coconut",
+      "name": "生椰拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 17,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 2,
+      "flavors": ["奶香", "椰香"],
+      "tagline": "椰奶底还是它，冬天也稳。",
+      "bestHours": [{ "start": 8, "end": 21 }],
+      "moods": ["想甜", "想舒服"]
+    },
+    {
+      "id": "luckin-winter-osmanthus",
+      "name": "桂花酒酿拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 19,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": ["花香", "奶香", "酒香"],
+      "tagline": "冬天的桂花味，热着喝更明显。",
+      "bestHours": [{ "start": 13, "end": 21 }],
+      "moods": ["想甜", "犒劳自己"]
+    },
+    {
+      "id": "manner-yirigao",
+      "name": "耶加雪菲奶咖",
+      "brand": "Manner",
+      "channel": "连锁咖啡",
+      "price": 22,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 2,
+      "flavors": ["花香", "柑橘", "奶香"],
+      "tagline": "花香和柑橘不会被奶盖住。",
+      "bestHours": [{ "start": 9, "end": 18 }],
+      "moods": ["要清爽", "犒劳自己"]
+    },
+    {
+      "id": "store-yirigao-drip",
+      "name": "耶加雪菲手冲",
+      "brand": "",
+      "channel": "精品店",
+      "price": 42,
+      "caffeine": 2,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": ["花香", "柑橘", "莓果"],
+      "tagline": "柑橘和花香的干净劲儿。",
+      "bestHours": [],
+      "moods": ["要提神", "要清爽"]
+    }
+  ]
+}
