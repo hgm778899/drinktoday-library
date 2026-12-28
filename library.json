@@ -1,0 +1,1904 @@
+{
+  "version": "2026.12.28.1",
+  "updatedAt": null,
+  "drinks": [
+    {
+      "id": "suntory-black",
+      "name": "三得利黑咖无糖",
+      "brand": "三得利",
+      "channel": "便利店",
+      "price": 7,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "坚果",
+        "谷物"
+      ],
+      "tagline": "便利店黑咖的天花板，苦得干净。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "suntory-latte",
+      "name": "三得利丝滑拿铁",
+      "brand": "三得利",
+      "channel": "便利店",
+      "price": 9,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "谷物"
+      ],
+      "tagline": "丝滑名不虚传，冰柜常青款。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "nescafe-black",
+      "name": "雀巢金牌黑咖",
+      "brand": "雀巢",
+      "channel": "便利店",
+      "price": 7,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "烟熏"
+      ],
+      "tagline": "老牌稳妥，提神够用。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "nescafe-latte",
+      "name": "雀巢丝滑拿铁",
+      "brand": "雀巢",
+      "channel": "便利店",
+      "price": 8,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "焦糖"
+      ],
+      "tagline": "偏甜的入门款，学生党老朋友。",
+      "bestHours": [],
+      "moods": [
+        "想甜",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "nongfu-carbon",
+      "name": "农夫山泉炭仌无糖",
+      "brand": "农夫山泉",
+      "channel": "便利店",
+      "price": 9,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "烟熏",
+        "黑巧",
+        "草本"
+      ],
+      "tagline": "炭烧风味，比三得利更有个性。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "nongfu-carbon-latte",
+      "name": "农夫山泉炭仌拿铁",
+      "brand": "农夫山泉",
+      "channel": "便利店",
+      "price": 12,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "黑巧"
+      ],
+      "tagline": "瓶装拿铁里的品质款。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "uni-president",
+      "name": "统一雅哈醇咖",
+      "brand": "统一",
+      "channel": "便利店",
+      "price": 6,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "焦糖"
+      ],
+      "tagline": "便宜大碗，口味偏甜。",
+      "bestHours": [],
+      "moods": [
+        "想甜"
+      ]
+    },
+    {
+      "id": "coca-georgia",
+      "name": "乔治亚经典黑咖",
+      "brand": "可口可乐",
+      "channel": "便利店",
+      "price": 6,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "谷物",
+        "黑巧"
+      ],
+      "tagline": "性价比之选，不功不过。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "luckin-coconut",
+      "name": "瑞幸生椰拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 16,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "椰香",
+        "奶香"
+      ],
+      "tagline": "现象级爆款，椰香撞咖啡的开创者。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "想甜"
+      ]
+    },
+    {
+      "id": "luckin-orangeC",
+      "name": "瑞幸橙C美式",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 14,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 1,
+      "strength": 2,
+      "flavors": [
+        "柑橘",
+        "热带水果"
+      ],
+      "tagline": "橙汁兑美式，维C与咖啡因双补。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 19
+        }
+      ],
+      "moods": [
+        "要清爽"
+      ]
+    },
+    {
+      "id": "luckin-soe-latte",
+      "name": "瑞幸 SOE 耶加雪菲拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 20,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "花香",
+        "柑橘",
+        "奶香"
+      ],
+      "tagline": "SOE 限定轮换，连锁里的精品尝鲜。",
+      "bestHours": [
+        {
+          "start": 8,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "luckin-amber",
+      "name": "瑞幸琥珀厚乳拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 18,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 2,
+      "flavors": [
+        "焦糖",
+        "奶香",
+        "坚果"
+      ],
+      "tagline": "厚乳的绵密感，冬季热门。",
+      "bestHours": [],
+      "moods": [
+        "想舒服",
+        "想甜"
+      ]
+    },
+    {
+      "id": "luckin-ice-shaken",
+      "name": "瑞幸冰吸生椰拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 17,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "椰香",
+        "柑橘"
+      ],
+      "tagline": "生椰加薄荷吸管，夏天限定。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "要清爽"
+      ]
+    },
+    {
+      "id": "cudi-coconut",
+      "name": "库迪生椰拿铁",
+      "brand": "库迪",
+      "channel": "连锁咖啡",
+      "price": 12,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "椰香",
+        "奶香"
+      ],
+      "tagline": "瑞幸平替，9.9 常态化。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "想甜"
+      ]
+    },
+    {
+      "id": "cudi-milk",
+      "name": "库迪厚乳拿铁",
+      "brand": "库迪",
+      "channel": "连锁咖啡",
+      "price": 12,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 2,
+      "flavors": [
+        "奶香",
+        "坚果"
+      ],
+      "tagline": "打折时喝性价比极高。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "starbucks-latte",
+      "name": "星巴克燕麦拿铁",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 33,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "麦芽",
+        "奶香",
+        "谷物"
+      ],
+      "tagline": "燕麦奶的标杆版本。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "starbucks-americano",
+      "name": "星巴克冰美式",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 30,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "焦糖"
+      ],
+      "tagline": "Meeting 标配，闭眼点不出错。",
+      "bestHours": [
+        {
+          "start": 7,
+          "end": 17
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "starbucks-frappuccino",
+      "name": "星巴克焦糖星冰乐",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 36,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "焦糖",
+        "奶香",
+        "香草"
+      ],
+      "tagline": "半甜品半咖啡，加奶油更快乐。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜"
+      ]
+    },
+    {
+      "id": "starbucks-coldbrew",
+      "name": "星巴克冷萃",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 34,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "焦糖"
+      ],
+      "tagline": "顺滑低酸，冷萃的入门标杆。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "要提神"
+      ]
+    },
+    {
+      "id": "starbucks-reserve",
+      "name": "星巴克臻选手冲",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 42,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "花香",
+        "柑橘"
+      ],
+      "tagline": "臻选门店的轮换豆，稳定出片。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "manner-latte",
+      "name": "Manner 拿铁",
+      "brand": "Manner",
+      "channel": "连锁咖啡",
+      "price": 20,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "奶香",
+        "黑巧"
+      ],
+      "tagline": "自带杯减 5 元，上海白领日常。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "manner-espresso",
+      "name": "Manner 浓缩",
+      "brand": "Manner",
+      "channel": "连锁咖啡",
+      "price": 15,
+      "caffeine": 2,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": [
+        "黑巧",
+        "坚果"
+      ],
+      "tagline": "15 元的良心浓缩，豆子一直在线。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "manner-coldbrew",
+      "name": "Manner 冰滴冷萃",
+      "brand": "Manner",
+      "channel": "连锁咖啡",
+      "price": 24,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": [
+        "酒香",
+        "发酵",
+        "黑巧"
+      ],
+      "tagline": "发酵感明显，进阶玩家款。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "犒劳自己",
+        "要清爽"
+      ]
+    },
+    {
+      "id": "mstand-black",
+      "name": "M Stand 黑咖",
+      "brand": "M Stand",
+      "channel": "连锁咖啡",
+      "price": 25,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "发酵"
+      ],
+      "tagline": "设计感门店 + 稳定出品。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 19
+        }
+      ],
+      "moods": [
+        "要清爽"
+      ]
+    },
+    {
+      "id": "mstand-oat",
+      "name": "M Stand 燕麦曲奇拿铁",
+      "brand": "M Stand",
+      "channel": "连锁咖啡",
+      "price": 32,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "谷物",
+        "奶香",
+        "焦糖"
+      ],
+      "tagline": "曲奇风味招牌款，甜而不腻。",
+      "bestHours": [],
+      "moods": [
+        "想甜",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "mstand-coconut",
+      "name": "M Stand 椰青冷萃",
+      "brand": "M Stand",
+      "channel": "连锁咖啡",
+      "price": 34,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 1,
+      "strength": 2,
+      "flavors": [
+        "椰香",
+        "热带水果"
+      ],
+      "tagline": "整颗椰青端上来，出片率满分。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "specialty-yejia",
+      "name": "耶加雪菲水洗手冲",
+      "brand": "",
+      "channel": "精品店",
+      "price": 38,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "花香",
+        "柑橘",
+        "茉莉"
+      ],
+      "tagline": "入门精品豆的教科书，花果香炸裂。",
+      "bestHours": [
+        {
+          "start": 8,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "specialty-geisha",
+      "name": "瑰夏单品手冲",
+      "brand": "",
+      "channel": "精品店",
+      "price": 68,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "花香",
+        "热带水果",
+        "蜂蜜"
+      ],
+      "tagline": "豆中香槟，喝的是运气。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "specialty-anaerobic",
+      "name": "厌氧日晒处理法",
+      "brand": "",
+      "channel": "精品店",
+      "price": 48,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "发酵",
+        "热带水果",
+        "酒香"
+      ],
+      "tagline": "风味炸裂的实验派，爱憎分明。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "specialty-soe-flat",
+      "name": "SOE 馥芮白",
+      "brand": "",
+      "channel": "精品店",
+      "price": 35,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "奶香",
+        "核果"
+      ],
+      "tagline": "单一产地的奶咖，风味更有记忆点。",
+      "bestHours": [
+        {
+          "start": 7,
+          "end": 17
+        }
+      ],
+      "moods": [
+        "犒劳自己",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "specialty-coldbrew",
+      "name": "精品冷萃 Nitro",
+      "brand": "",
+      "channel": "精品店",
+      "price": 42,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "焦糖",
+        "酒香"
+      ],
+      "tagline": "氮气打出的丝滑，像黑啤的口感。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "home-pourover",
+      "name": "挂耳手冲",
+      "brand": "",
+      "channel": "家里",
+      "price": 5,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "谷物",
+        "坚果"
+      ],
+      "tagline": "办公室工位就能冲，成本 5 块。",
+      "bestHours": [
+        {
+          "start": 7,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "想舒服",
+        "要提神"
+      ]
+    },
+    {
+      "id": "home-freeze",
+      "name": "冻干粉冰美式",
+      "brand": "",
+      "channel": "家里",
+      "price": 4,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "谷物"
+      ],
+      "tagline": "三顿半/永璞加水加冰，30 秒搞定。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 16
+        }
+      ],
+      "moods": [
+        "要提神",
+        "要清爽"
+      ]
+    },
+    {
+      "id": "home-moka",
+      "name": "摩卡壶浓缩",
+      "brand": "",
+      "channel": "家里",
+      "price": 4,
+      "caffeine": 2,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": [
+        "黑巧",
+        "烟熏"
+      ],
+      "tagline": "炉子上咕嘟咕嘟，意大利式日常。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 14
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "home-hand-latte",
+      "name": "手冲兑奶自制拿铁",
+      "brand": "",
+      "channel": "家里",
+      "price": 6,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "谷物"
+      ],
+      "tagline": "手冲加牛奶，成本不到门店三分之一。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "home-coldbrew",
+      "name": "自制冷萃瓶",
+      "brand": "",
+      "channel": "家里",
+      "price": 3,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "谷物"
+      ],
+      "tagline": "睡前泡一壶，冰箱过夜，明早即饮。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "要提神",
+        "要清爽"
+      ]
+    },
+    {
+      "id": "decaf-chain-latte",
+      "name": "低因拿铁（可换豆）",
+      "brand": "",
+      "channel": "连锁咖啡",
+      "price": 22,
+      "caffeine": 0,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "奶香"
+      ],
+      "tagline": "Manner/星巴克都支持换低因豆，记得说。",
+      "bestHours": [
+        {
+          "start": 17,
+          "end": 23
+        }
+      ],
+      "moods": [
+        "别影响睡觉",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "matcha",
+      "name": "抹茶拿铁",
+      "brand": "",
+      "channel": "连锁咖啡",
+      "price": 25,
+      "caffeine": 0,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "绿茶",
+        "奶香"
+      ],
+      "tagline": "茶多酚的清醒，更柔和持久。",
+      "bestHours": [],
+      "moods": [
+        "别影响睡觉",
+        "要清爽"
+      ]
+    },
+    {
+      "id": "cocoa-hot",
+      "name": "热可可",
+      "brand": "",
+      "channel": "连锁咖啡",
+      "price": 28,
+      "caffeine": 0,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "牛奶巧克力"
+      ],
+      "tagline": "不喝咖啡的日子，也要有杯热的。",
+      "bestHours": [],
+      "moods": [
+        "想舒服",
+        "想甜",
+        "别影响睡觉"
+      ]
+    },
+    {
+      "id": "chamomile",
+      "name": "洋甘菊茶",
+      "brand": "",
+      "channel": "精品店",
+      "price": 30,
+      "caffeine": 0,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "草本",
+        "花香"
+      ],
+      "tagline": "睡前最后的温柔。",
+      "bestHours": [
+        {
+          "start": 19,
+          "end": 23
+        }
+      ],
+      "moods": [
+        "别影响睡觉"
+      ]
+    },
+    {
+      "id": "luckin-cherry",
+      "name": "瑞幸樱花莓莓拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 19,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "莓果",
+        "奶香",
+        "花香"
+      ],
+      "tagline": "春季限定的粉色浪漫，樱花糖浆加莓果。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜",
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "luckin-orange-blossom",
+      "name": "瑞幸橙花白咖",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 18,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 1,
+      "strength": 2,
+      "flavors": [
+        "花香",
+        "柑橘"
+      ],
+      "tagline": "夏末限定，橙花香气加冷萃。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要清爽"
+      ]
+    },
+    {
+      "id": "luckin-chestnut",
+      "name": "瑞幸生酪拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 19,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "坚果",
+        "奶香",
+        "焦糖"
+      ],
+      "tagline": "秋天的第一颗栗子，绵密到犯规。",
+      "bestHours": [],
+      "moods": [
+        "想舒服",
+        "想甜"
+      ]
+    },
+    {
+      "id": "luckin-ginger",
+      "name": "瑞幸姜饼人拿铁",
+      "brand": "瑞幸",
+      "channel": "连锁咖啡",
+      "price": 19,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "肉桂",
+        "焦糖",
+        "香草"
+      ],
+      "tagline": "圣诞限定，姜饼糖浆+肉桂粉。",
+      "bestHours": [
+        {
+          "start": 13,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "starbucks-pumpkin",
+      "name": "星巴克南瓜丝绒拿铁",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 39,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "肉桂",
+        "香草",
+        "奶香"
+      ],
+      "tagline": "秋天的仪式感，全球现象级限定。",
+      "bestHours": [
+        {
+          "start": 12,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "starbucks-toffee",
+      "name": "星巴克太妃榛果拿铁",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 37,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "榛子",
+        "焦糖",
+        "奶香"
+      ],
+      "tagline": "冬季红标，太妃糖的甜蜜暴击。",
+      "bestHours": [],
+      "moods": [
+        "想甜",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "starbucks-mango",
+      "name": "星巴克芒果星冰乐",
+      "brand": "星巴克",
+      "channel": "连锁咖啡",
+      "price": 38,
+      "caffeine": 0,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "热带水果"
+      ],
+      "tagline": "夏天限定，无咖啡因的冰爽。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "想甜",
+        "别影响睡觉"
+      ]
+    },
+    {
+      "id": "seesaw-latte",
+      "name": "Seesaw 招牌拿铁",
+      "brand": "Seesaw",
+      "channel": "连锁咖啡",
+      "price": 28,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "奶香",
+        "黑巧"
+      ],
+      "tagline": "创意精品连锁的稳定出品。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "seasaw-yuzu",
+      "name": "Seesaw 柚子美式",
+      "brand": "Seesaw",
+      "channel": "连锁咖啡",
+      "price": 30,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 1,
+      "strength": 2,
+      "flavors": [
+        "柑橘",
+        "花香"
+      ],
+      "tagline": "柚子冷萃汁，酸感明亮。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要清爽"
+      ]
+    },
+    {
+      "id": "seesaw-oat",
+      "name": "Seesaw 乌龙轻乳茶拿铁",
+      "brand": "Seesaw",
+      "channel": "连锁咖啡",
+      "price": 30,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "乌龙",
+        "奶香"
+      ],
+      "tagline": "茶咖融合代表作。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "别影响睡觉",
+        "要清爽"
+      ]
+    },
+    {
+      "id": "peets-latte",
+      "name": "Peet's 拿铁",
+      "brand": "Peet's",
+      "channel": "连锁咖啡",
+      "price": 30,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": [
+        "黑巧",
+        "焦糖"
+      ],
+      "tagline": "深烘流派，咖啡味最冲的奶咖。",
+      "bestHours": [],
+      "moods": [
+        "想舒服",
+        "要提神"
+      ]
+    },
+    {
+      "id": "peets-coldbrew",
+      "name": "Peet's 冷萃",
+      "brand": "Peet's",
+      "channel": "连锁咖啡",
+      "price": 32,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": [
+        "黑巧",
+        "烟熏"
+      ],
+      "tagline": "伯克利老炮的深烘冷萃，苦味爱好者首选。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要提神",
+        "要清爽"
+      ]
+    },
+    {
+      "id": "peets-freddo",
+      "name": "Peet's Freddo 浓缩冰咖",
+      "brand": "Peet's",
+      "channel": "连锁咖啡",
+      "price": 36,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 1,
+      "strength": 3,
+      "flavors": [
+        "黑巧",
+        "焦糖"
+      ],
+      "tagline": "希腊式打泡浓缩，厚泡沫冰咖。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要提神",
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "tims-latte",
+      "name": "Tims 枫糖拿铁",
+      "brand": "Tims",
+      "channel": "连锁咖啡",
+      "price": 24,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "枫糖",
+        "奶香"
+      ],
+      "tagline": "加拿大枫糖浆，甜味有层次。",
+      "bestHours": [],
+      "moods": [
+        "想甜",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "tims-double",
+      "name": "Tims 双奶双糖黑咖",
+      "brand": "Tims",
+      "channel": "连锁咖啡",
+      "price": 18,
+      "caffeine": 2,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 2,
+      "flavors": [
+        "奶香",
+        "焦糖"
+      ],
+      "tagline": "加拿大国民喝法，double double。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 14
+        }
+      ],
+      "moods": [
+        "想舒服",
+        "要提神"
+      ]
+    },
+    {
+      "id": "tims-coldbrew",
+      "name": "Tims 石墨冷萃",
+      "brand": "Tims",
+      "channel": "连锁咖啡",
+      "price": 26,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "坚果"
+      ],
+      "tagline": "石墨色系冷萃，顺滑带果酸。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要清爽"
+      ]
+    },
+    {
+      "id": "costa-latte",
+      "name": "Costa 经典拿铁",
+      "brand": "Costa",
+      "channel": "连锁咖啡",
+      "price": 29,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "奶香",
+        "坚果"
+      ],
+      "tagline": "英伦代表，奶泡绵密。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "pacific-black",
+      "name": "太平洋精品黑咖",
+      "brand": "太平洋咖啡",
+      "channel": "连锁咖啡",
+      "price": 26,
+      "caffeine": 2,
+      "temperature": "both",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "坚果",
+        "谷物"
+      ],
+      "tagline": "商超旁的快捷精品。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 16
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "timohouse-latte",
+      "name": "Timo 挂耳现冲拿铁",
+      "brand": "Timo",
+      "channel": "连锁咖啡",
+      "price": 22,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "谷物"
+      ],
+      "tagline": "新锐小店风，性价比在线。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "heytea-cool",
+      "name": "喜茶咖啡波波冰",
+      "brand": "喜茶",
+      "channel": "茶饮店",
+      "price": 25,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 3,
+      "strength": 1,
+      "flavors": [
+        "黑糖",
+        "奶香",
+        "谷物"
+      ],
+      "tagline": "芝士波波+咖啡，甜品化的咖啡因。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜"
+      ]
+    },
+    {
+      "id": "heytea-espresso",
+      "name": "喜茶浓咖啡波波冰",
+      "brand": "喜茶",
+      "channel": "茶饮店",
+      "price": 27,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "黑糖",
+        "奶香"
+      ],
+      "tagline": "双份浓缩，咖啡味更正。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜",
+        "要提神"
+      ]
+    },
+    {
+      "id": "nayuki-latte",
+      "name": "奈雪宝藏茶拿铁",
+      "brand": "奈雪",
+      "channel": "茶饮店",
+      "price": 24,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "焦糖",
+        "谷物"
+      ],
+      "tagline": "奶茶店里的咖啡平替。",
+      "bestHours": [
+        {
+          "start": 11,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "想甜"
+      ]
+    },
+    {
+      "id": "coco-coffee",
+      "name": "CoCo 红果咖啡冰",
+      "brand": "CoCo",
+      "channel": "茶饮店",
+      "price": 16,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "莓果",
+        "柑橘"
+      ],
+      "tagline": "果咖路线，15 块的快乐。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 21
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "想甜"
+      ]
+    },
+    {
+      "id": "familymart-black",
+      "name": "全家湃客黑咖",
+      "brand": "全家",
+      "channel": "便利店",
+      "price": 8,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "黑巧",
+        "谷物"
+      ],
+      "tagline": "湃客咖啡机现打，自助加冰。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 16
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "familymart-latte",
+      "name": "全家湃客拿铁",
+      "brand": "全家",
+      "channel": "便利店",
+      "price": 10,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": true,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "奶香"
+      ],
+      "tagline": "冬天捧在手里刚好。",
+      "bestHours": [],
+      "moods": [
+        "想舒服"
+      ]
+    },
+    {
+      "id": "lawson-straight",
+      "name": "罗森直火黑咖",
+      "brand": "罗森",
+      "channel": "便利店",
+      "price": 7,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "烟熏",
+        "黑巧"
+      ],
+      "tagline": "直火烘焙，烟熏感强。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "711-brew",
+      "name": "7-11 现磨咖啡",
+      "brand": "7-Eleven",
+      "channel": "便利店",
+      "price": 10,
+      "caffeine": 2,
+      "temperature": "both",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "坚果",
+        "谷物"
+      ],
+      "tagline": "自助咖啡机，加奶加糖随你。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "specialty-kenya",
+      "name": "肯尼亚 AA 水洗手冲",
+      "brand": "",
+      "channel": "精品店",
+      "price": 45,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 2,
+      "flavors": [
+        "莓果",
+        "柑橘"
+      ],
+      "tagline": "乌梅与红莓的酸质，辨识度最高。",
+      "bestHours": [
+        {
+          "start": 8,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "specialty-guji",
+      "name": "Guji 日晒 SODO 手冲",
+      "brand": "",
+      "channel": "精品店",
+      "price": 42,
+      "caffeine": 1,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "莓果",
+        "花香",
+        "热带水果"
+      ],
+      "tagline": "埃塞日晒的甜感炸弹。",
+      "bestHours": [
+        {
+          "start": 8,
+          "end": 18
+        }
+      ],
+      "moods": [
+        "犒劳自己",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "specialty-iceblend",
+      "name": "冰博克牛奶Dirty",
+      "brand": "",
+      "channel": "精品店",
+      "price": 38,
+      "caffeine": 2,
+      "temperature": "iced",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 3,
+      "flavors": [
+        "奶香",
+        "黑巧",
+        "焦糖"
+      ],
+      "tagline": "冰博克提纯牛奶，分层 Dirty 的浓郁版。",
+      "bestHours": [
+        {
+          "start": 9,
+          "end": 19
+        }
+      ],
+      "moods": [
+        "要提神",
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "specialty-olab",
+      "name": "冰爽果咖特调",
+      "brand": "",
+      "channel": "精品店",
+      "price": 40,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "柑橘",
+        "莓果",
+        "热带水果"
+      ],
+      "tagline": "当季水果 + 冷萃，特调师的发挥。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 20
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "犒劳自己"
+      ]
+    },
+    {
+      "id": "home-espresso-machine",
+      "name": "家用半自动浓缩",
+      "brand": "",
+      "channel": "家里",
+      "price": 8,
+      "caffeine": 2,
+      "temperature": "hot",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 3,
+      "flavors": [
+        "黑巧",
+        "坚果"
+      ],
+      "tagline": "百胜图/德龙，家里的小吧台。",
+      "bestHours": [
+        {
+          "start": 6,
+          "end": 15
+        }
+      ],
+      "moods": [
+        "要提神"
+      ]
+    },
+    {
+      "id": "home-instant-milk",
+      "name": "速溶奶咖",
+      "brand": "",
+      "channel": "家里",
+      "price": 2,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 2,
+      "strength": 1,
+      "flavors": [
+        "奶香",
+        "焦糖"
+      ],
+      "tagline": "两条速溶，宿舍与加班夜的老朋友。",
+      "bestHours": [],
+      "moods": [
+        "想舒服",
+        "想甜"
+      ]
+    },
+    {
+      "id": "home-tea-latte",
+      "name": "红茶咖啡对半",
+      "brand": "",
+      "channel": "家里",
+      "price": 4,
+      "caffeine": 1,
+      "temperature": "both",
+      "milky": true,
+      "sweetness": 1,
+      "strength": 1,
+      "flavors": [
+        "红茶",
+        "奶香"
+      ],
+      "tagline": "港式鸳鸯的自制版。",
+      "bestHours": [],
+      "moods": [
+        "别影响睡觉",
+        "想舒服"
+      ]
+    },
+    {
+      "id": "home-iced-pourover",
+      "name": "冰手冲",
+      "brand": "",
+      "channel": "家里",
+      "price": 6,
+      "caffeine": 1,
+      "temperature": "iced",
+      "milky": false,
+      "sweetness": 0,
+      "strength": 1,
+      "flavors": [
+        "柑橘",
+        "花香"
+      ],
+      "tagline": "滤杯下直接接冰块，风味浓缩成更亮的酸。",
+      "bestHours": [
+        {
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "moods": [
+        "要清爽",
+        "犒劳自己"
+      ]
+    }
+  ]
+}
